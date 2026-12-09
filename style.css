@@ -251,6 +251,17 @@ footer p {
     outline: none;
 }
 
+/* About Page Image */
+.about-image {
+    width: 100%;
+    max-width: 500px;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    margin: 25px auto;
+    border-radius: 10px;
+}
+
 #event-search:focus {
     border-color: #2878bd;
     box-shadow: 0 0 6px rgba(40, 120, 189, 0.3);
