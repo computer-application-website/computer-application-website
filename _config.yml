@@ -1,0 +1,4 @@
+url: "https://computer-application-website.github.io"
+baseurl: "/computer-application-website"
+include:
+  - images
