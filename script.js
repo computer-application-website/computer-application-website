@@ -1,12 +1,27 @@
 const menuToggle = document.getElementById("menu-toggle");
 const navLinks = document.getElementById("nav-links");
 
-menuToggle.addEventListener("click", function () {
-    navLinks.classList.toggle("active");
+if (menuToggle && navLinks) {
+    menuToggle.addEventListener("click", function () {
+        navLinks.classList.toggle("active");
 
-    const isExpanded = navLinks.classList.contains("active");
-    menuToggle.setAttribute("aria-expanded", isExpanded);
-});
+        const isExpanded = navLinks.classList.contains("active");
+        menuToggle.setAttribute("aria-expanded", isExpanded);
+    });
+
+    navLinks.querySelectorAll("a").forEach(function (link) {
+        const linkPath = new URL(link.href).pathname;
+        if (linkPath === window.location.pathname ||
+            (window.location.pathname.endsWith("/") && linkPath.endsWith("/index.html"))) {
+            link.classList.add("active");
+        }
+
+        link.addEventListener("click", function () {
+            navLinks.classList.remove("active");
+            menuToggle.setAttribute("aria-expanded", "false");
+        });
+    });
+}
 // Contact Form Functionality
 const contactForm = document.getElementById("contact-form");
 
@@ -53,19 +68,25 @@ if (lightbox && lightboxImg && closeLightbox) {
 // Event Search Functionality
 const eventSearch = document.getElementById("event-search");
 const eventCards = document.querySelectorAll(".event-card");
+const eventResultsCount = document.getElementById("event-results-count");
+const noEvents = document.getElementById("no-events");
 
-if (eventSearch) {
+if (eventSearch && eventResultsCount && noEvents) {
     eventSearch.addEventListener("input", function() {
-        const searchText = eventSearch.value.toLowerCase();
+        const searchText = eventSearch.value.trim().toLowerCase();
+        let visibleCount = 0;
 
         eventCards.forEach(function(card) {
             const eventName = card.textContent.toLowerCase();
+            const matchesSearch = eventName.includes(searchText);
 
-            if (eventName.includes(searchText)) {
-                card.style.display = "block";
-            } else {
-                card.style.display = "none";
+            card.hidden = !matchesSearch;
+            if (matchesSearch) {
+                visibleCount += 1;
             }
         });
+
+        eventResultsCount.textContent = visibleCount + (visibleCount === 1 ? " event" : " events");
+        noEvents.hidden = visibleCount !== 0;
     });
 }

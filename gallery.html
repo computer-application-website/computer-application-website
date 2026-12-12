@@ -13,7 +13,7 @@
         <nav class="navbar">
             <div class="logo">Computer Applications</div>
 
-            <button class="menu-toggle" id="menu-toggle">☰</button>
+            <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Toggle navigation">☰</button>
 
             <ul class="nav-links" id="nav-links">
                 <li><a href="index.html">Home</a></li>
@@ -31,55 +31,57 @@
             <p>A glimpse of our department activities and events.</p>
         </section>
 
-        <section class="intro">
-            <h2>Department Gallery</h2>
-            <p>Explore moments from workshops, seminars and student activities.</p>
-        </section>
-
-        <section class="intro">
-            <h2>Workshops</h2>
-            <p>Learning through practical sessions and technical workshops.</p>
-        </section>
-
-        <section class="intro">
-            <h2>Seminars</h2>
-            <p>Sharing knowledge and exploring new ideas in technology.</p>
-        </section>
-
-        <section class="intro">
-            <h2>Student Activities</h2>
-            <p>Celebrating creativity, teamwork and student participation.</p>
-        </section>
-
-        <section class="gallery-section">
-            <h2>Our Memories</h2>
+        <section class="gallery-section" aria-labelledby="gallery-heading">
+            <div class="gallery-intro">
+                <span class="section-kicker">Life in our department</span>
+                <h2 id="gallery-heading">Learning is better together</h2>
+                <p>A visual look at classroom learning, collaboration, and student projects. Each activity is a chance to practice new skills and learn from one another.</p>
+            </div>
 
             <div class="gallery-grid">
+                <article class="gallery-card">
+                    <img src="computer_lab.jpg" alt="Students learning together in the computer lab" loading="lazy" decoding="async">
+                    <div class="gallery-card__caption">
+                        <span>In the lab</span>
+                        <h3>Learning by doing</h3>
+                        <p>Students build practical skills through shared access to tools and technology.</p>
+                    </div>
+                </article>
 
-                <div class="gallery-card">
-                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3" alt="Students using computers">
-                    <h3>Technical Learning</h3>
-                </div>
+                <article class="gallery-card">
+                    <img src="images/image/classroom-workshop.jpg" alt="Instructor leading an interactive class" loading="lazy" decoding="async">
+                    <div class="gallery-card__caption">
+                        <span>In class</span>
+                        <h3>Interactive learning</h3>
+                        <p>Questions and demonstrations turn lessons into active learning.</p>
+                    </div>
+                </article>
 
-                <div class="gallery-card">
-                    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" alt="Team working together">
-                    <h3>Team Activities</h3>
-                </div>
+                <article class="gallery-card">
+                    <img src="images/image/student-collaboration.jpg" alt="Instructor and students discussing together" loading="lazy" decoding="async">
+                    <div class="gallery-card__caption">
+                        <span>Teamwork</span>
+                        <h3>Ideas come together</h3>
+                        <p>Working together helps students learn from different perspectives.</p>
+                    </div>
+                </article>
 
-                <div class="gallery-card">
-                    <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94" alt="Academic event">
-                    <h3>Academic Events</h3>
-                </div>
-
-                <div class="gallery-card">
-                    <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4" alt="Group discussion">
-                    <h3>Group Discussions</h3>
-                </div>
-
+                <article class="gallery-card">
+                    <img src="images/image/student-showcase.jpg" alt="Students presenting projects at a campus showcase" loading="lazy" decoding="async">
+                    <div class="gallery-card__caption">
+                        <span>Student projects</span>
+                        <h3>Sharing what we create</h3>
+                        <p>Project showcases give students room to share what they have been working on.</p>
+                    </div>
+                </article>
             </div>
         </section>
 
-
+        <section class="gallery-outro">
+            <h2>Have a moment to share?</h2>
+            <p>We are always glad to hear about student projects and department activities.</p>
+            <a href="contact.html" class="hero-btn">Contact the department</a>
+        </section>
 
         <div class="lightbox" id="lightbox">
             <span class="close-lightbox" id="close-lightbox">&times;</span>

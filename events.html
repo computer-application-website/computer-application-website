@@ -12,7 +12,7 @@
     <header>
         <nav class="navbar">
             <div class="logo">Computer Applications</div>
-            <button class="menu-toggle" id="menu-toggle">☰</button>
+            <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Toggle navigation">☰</button>
             <ul class="nav-links" id="nav-links">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About</a></li>
@@ -29,27 +29,56 @@
             <p>Explore workshops, seminars and exciting activities.</p>
         </section>
 
-        <section class="intro">
-            <h2>Our Events</h2>
-            <input type="text" id="event-search"
-placeholder="Search events...">
+        <section class="events-section" aria-labelledby="events-heading">
+            <div class="events-heading">
+                <span class="section-kicker">Learn · Connect · Create</span>
+                <h2 id="events-heading">Find your next opportunity</h2>
+                <p>From hands-on practice to conversations about new technology, department activities create space to learn with classmates, ask questions, and share ideas.</p>
+            </div>
 
+            <div class="events-toolbar">
+                <label class="sr-only" for="event-search">Search events</label>
+                <input type="search" id="event-search" placeholder="Search events by name or topic..." aria-controls="event-list">
+                <p id="event-results-count" aria-live="polite">3 events</p>
+            </div>
 
+            <div class="event-grid" id="event-list">
+                <article class="event-card">
+                    <img class="event-card__image" src="images/image/classroom-workshop.jpg" alt="Instructor leading an interactive class" loading="lazy" decoding="async">
+                    <div class="event-card__content">
+                        <span class="event-card__number">01</span>
+                        <span class="event-card__type">Hands-on learning</span>
+                        <h3>Technical Workshop</h3>
+                        <p>Work through practical exercises, try new tools, and learn by building alongside classmates. These sessions connect classroom concepts with real tasks.</p>
+                    </div>
+                </article>
 
-            <p>Discover the events and learning opportunities organized by our department.</p>
-        </section>
-<section class="intro event-card">
-            <h2>Technical Workshop</h2>
-            <p>Students explore modern technologies through practical learning sessions.</p>
-        </section>
-<section class="intro event-card">
-            <h2>Seminar</h2>
-            <p>Interactive seminars help students learn about new developments in technology.</p>
-        </section>
+                <article class="event-card">
+                    <img class="event-card__image" src="images/image/student-collaboration.jpg" alt="Instructor and students discussing together" loading="lazy" decoding="async">
+                    <div class="event-card__content">
+                        <span class="event-card__number">02</span>
+                        <span class="event-card__type">Ideas &amp; insights</span>
+                        <h3>Technology Seminar</h3>
+                        <p>Hear perspectives on emerging topics and take part in open discussion. Bring your questions and explore how technology is changing the way we work.</p>
+                    </div>
+                </article>
 
-        <section class="intro event-card">
-            <h2>Annual Department Function</h2>
-            <p>A platform to celebrate student participation, creativity and achievements.</p>
+                <article class="event-card">
+                    <img class="event-card__image" src="images/image/student-showcase.jpg" alt="Students presenting projects at a campus showcase" loading="lazy" decoding="async">
+                    <div class="event-card__content">
+                        <span class="event-card__number">03</span>
+                        <span class="event-card__type">Community</span>
+                        <h3>Annual Department Function</h3>
+                        <p>Recognize student effort and achievements across the department. The gathering brings people together to share work and celebrate as a community.</p>
+                    </div>
+                </article>
+            </div>
+            <p class="no-events" id="no-events" hidden>No events match that search. Try another name or topic.</p>
+            <aside class="events-note">
+                <h2>Have an idea for an activity?</h2>
+                <p>We welcome ideas that help students learn, collaborate, and explore new areas of computer applications.</p>
+                <a href="contact.html" class="events-contact-link">Get in touch</a>
+            </aside>
         </section>
     </main>
 

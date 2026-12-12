@@ -13,7 +13,7 @@
         <nav class="navbar">
             <div class="logo">Computer Applications</div>
 
-            <button class="menu-toggle" id="menu-toggle">☰</button>
+            <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Toggle navigation">☰</button>
 
             <ul class="nav-links" id="nav-links">
                 <li><a href="index.html">Home</a></li>
@@ -31,30 +31,30 @@
             <p>We would love to hear from you.</p>
         </section>
 
-        <section class="intro">
+        <section class="intro contact-section">
             <h2>Get In Touch</h2>
             <p>Have a question or suggestion? Send us a message.</p>
 
-            <form id="contact-form">
-                <p>
+            <form id="contact-form" class="contact-form">
+                <div class="form-field">
                     <label for="name">Your Name</label><br>
                     <input type="text" id="name" placeholder="Enter your name" required>
-                </p>
+                </div>
 
-                <p>
+                <div class="form-field">
                     <label for="email">Your Email</label><br>
                     <input type="email" id="email" placeholder="Enter your email" required>
-                </p>
+                </div>
 
-                <p>
+                <div class="form-field">
                     <label for="message">Your Message</label><br>
                     <textarea id="message" rows="5" placeholder="Write your message" required></textarea>
-                </p>
+                </div>
 
-                <button type="submit" class="hero-btn">Send Message</button>
+                <button type="submit" class="contact-submit">Send Message</button>
             </form>
 
-            <p id="form-message"></p>
+            <p id="form-message" class="form-message" aria-live="polite"></p>
         </section>
     </main>
 
@@ -66,4 +66,3 @@
 
 </body>
 </html>
-s

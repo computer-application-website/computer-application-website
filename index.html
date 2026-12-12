@@ -11,10 +11,8 @@
     <header>
         <nav class="navbar">
             <div class="logo">Computer Applications</div>
-            <button class="menu-toggle" id="menu-toggle">
-    ☰
-</button>
-            <ul class="nav-links" id="nav-links"></ul>
+            <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+            <ul class="nav-links" id="nav-links">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About</a></li>
                 <li><a href="events.html">Events</a></li>
@@ -25,30 +23,79 @@
     </header>
 
     <main>
-        <section class="hero">
-            <h1>Welcome to Computer Applications Department</h1>
-            <p>Explore our department, discover exciting events, activities and achievements.</p>
-            <a href="about.html" class="hero-btn">Explore More</a>
+        <section class="hero home-hero">
+            <div class="home-hero__inner">
+                <span class="hero-kicker">Department of Computer Applications</span>
+                <h1>Build skills for a digital world.</h1>
+                <p>Learn through practice, curiosity, and collaboration. Discover a department where students explore technology and turn ideas into useful skills.</p>
+                <div class="home-hero__actions">
+                    <a href="about.html" class="hero-btn">Discover our department</a>
+                    <a href="events.html" class="hero-btn hero-btn--outline">Explore events</a>
+                </div>
+            </div>
         </section>
 
-        <section class="intro">
-            <h2>About Our Department</h2>
-            <p>
-                The Computer Applications Department focuses on
-                technology, innovation, learning and practical skills.
-                We encourage students to explore the world of
-                computer applications.
-            </p>
+        <section class="home-intro home-container">
+            <div class="home-intro__copy">
+                <span class="section-kicker">Learn by doing</span>
+                <h2>Technology starts with a curious mind.</h2>
+                <p>Computer applications connect problem-solving with tools people use every day. Our department encourages students to ask questions, build a strong foundation, and apply what they learn.</p>
+                <p>Through practical learning and shared ideas, students can grow their confidence and prepare to take on new challenges in a changing digital world.</p>
+                <a href="about.html" class="text-link">Get to know the department <span aria-hidden="true">&rarr;</span></a>
+            </div>
+            <figure class="home-intro__image">
+                <img src="computer_lab.jpg" alt="Students learning in a computer lab" loading="lazy" decoding="async">
+                <figcaption>Practical learning, shared discovery</figcaption>
+            </figure>
         </section>
 
-        <section class="intro">
-            <h2>Department Activities</h2>
-            <p>Our students participate in coding activities, technical workshops, group discussions and practical learning sessions.</p>
+        <section class="home-pillars">
+            <div class="home-container">
+                <div class="home-section-heading">
+                    <span class="section-kicker">Our approach</span>
+                    <h2>More than learning the tools</h2>
+                    <p>Build a foundation that supports new ideas, thoughtful work, and collaboration.</p>
+                </div>
+                <div class="home-pillar-grid">
+                    <article class="home-pillar-card">
+                        <span class="home-pillar-card__number">01</span>
+                        <h3>Practical skills</h3>
+                        <p>Connect classroom concepts with hands-on practice and meaningful project work.</p>
+                    </article>
+                    <article class="home-pillar-card">
+                        <span class="home-pillar-card__number">02</span>
+                        <h3>Curiosity &amp; discovery</h3>
+                        <p>Explore new technologies, ask questions, and keep learning as the digital world evolves.</p>
+                    </article>
+                    <article class="home-pillar-card">
+                        <span class="home-pillar-card__number">03</span>
+                        <h3>Learning together</h3>
+                        <p>Share perspectives, support one another, and grow through collaboration.</p>
+                    </article>
+                </div>
+            </div>
         </section>
 
-        <section class="intro">
-            <h2>Our Achievements</h2>
-            <p>We encourage students to develop technical skills, creativity, teamwork and academic excellence through various departmental activities.</p>
+        <section class="home-discover home-container">
+            <div class="home-section-heading">
+                <span class="section-kicker">Take a closer look</span>
+                <h2>There is always more to explore</h2>
+                <p>See what is happening, revisit recent moments, or reach out to the department.</p>
+            </div>
+            <div class="home-link-grid">
+                <a href="events.html" class="home-link-card">
+                    <h3>Events &amp; activities <span aria-hidden="true">&rarr;</span></h3>
+                    <p>Find workshops, talks, and ways to get involved with department life.</p>
+                </a>
+                <a href="gallery.html" class="home-link-card">
+                    <h3>Photo gallery <span aria-hidden="true">&rarr;</span></h3>
+                    <p>Browse snapshots of learning, teamwork, and student projects.</p>
+                </a>
+                <a href="contact.html" class="home-link-card">
+                    <h3>Get in touch <span aria-hidden="true">&rarr;</span></h3>
+                    <p>Have a question or an idea? We would be glad to hear from you.</p>
+                </a>
+            </div>
         </section>
 
     </main>
